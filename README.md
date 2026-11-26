@@ -1,4 +1,4 @@
-# <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" alt="git admin" width="40" />  Report Builder
+# <img src="https://raw.githubusercontent.com/inerttila/Inerttila/refs/heads/main/logo/inert-mark.svg" alt="Inert" height="40" />  Report Builder
 
 Report Builder is a visual drag-and-drop tool for designing multi-page PDF and Excel report templates and instantly generating production-ready code (HTML/CSS, Python ReportLab, OpenPyXL, XML/QWeb, React). Build once, export anywhere, iterate faster.
 
